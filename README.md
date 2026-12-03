@@ -2,6 +2,10 @@
 
 A machine learning project that explores customer churn in a telecommunications dataset and compares classification models to identify customers at risk of leaving.
 
+## Live demo
+
+Try the deployed Streamlit app: [Customer Churn Prediction](https://customer-churn-prediction-9qtjckdj8bmxclt9bhugkg.streamlit.app/)
+
 ## Project files
 
 - `Telco_Churn_ML_Project.ipynb` — data exploration, preprocessing, model training, evaluation, and feature-importance analysis.
